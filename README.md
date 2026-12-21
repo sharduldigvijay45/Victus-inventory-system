@@ -34,6 +34,22 @@ npm run dev
 <img width="1912" height="891" alt="Screenshot 2026-12-21 143742" src="https://github.com/user-attachments/assets/9b1730e7-a387-4d13-8de5-f5a972fa4a6f" />
 <img width="1876" height="880" alt="Screenshot 2026-12-21 143724" src="https://github.com/user-attachments/assets/9d7da612-5ddb-4aa3-a517-16f484285852" />
 <img width="1737" height="802" alt="Screenshot 2026-12-21 143638" src="https://github.com/user-attachments/assets/211d5c14-7b7a-4119-9129-6bbeb6d578c6" />
+``
+### Features Status
+### Completed Features
+- Role-based Authentication (Admin & Staff) using JWT and bcrypt
+- Product Management (Add, Edit, Search, Status Active/Inactive, Low Stock filter)
+- Category, Supplier, and Customer Management
+- Stock In & Manual Stock Reduction with Transactional Audit Trail (`stock_movements`)
+- Order Management Lifecycle (Pending, Confirmed, Completed, Cancelled) with Row-Level Locking (`FOR UPDATE`)
+- Reports & Stock Movement History with date filtering and CSV export
+- Verification test script (`backend/test/verify_logic.js`)
 
+### Incomplete / Future Enhancements
+- Cloud deployment (currently configured for local evaluation)
+- Email/SMS notifications for low-stock alerts
+- Automated PDF invoice mailing
+### Demo Video
+- [Watch Full Demo Video (Google Drive)](https://drive.google.com/file/d/1lr-Ufrcnm6OiwlBfSAxCVdRWM4WC2-cm/view?usp=sharing)
 
 
