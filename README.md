@@ -22,3 +22,11 @@ A full-stack Inventory & Sales Order Management System built with **React**, **N
 ```bash
 cd backend
 npm install
+```
+### 3.Screenshots
+<img width="1912" height="891" alt="Screenshot 2026-12-21 143742" src="https://github.com/user-attachments/assets/9b1730e7-a387-4d13-8de5-f5a972fa4a6f" />
+<img width="1876" height="880" alt="Screenshot 2026-12-21 143724" src="https://github.com/user-attachments/assets/9d7da612-5ddb-4aa3-a517-16f484285852" />
+<img width="1737" height="802" alt="Screenshot 2026-12-21 143638" src="https://github.com/user-attachments/assets/211d5c14-7b7a-4119-9129-6bbeb6d578c6" />
+
+
+
