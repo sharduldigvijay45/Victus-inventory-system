@@ -42,6 +42,10 @@ node test/verify_logic.js
 <img width="1912" height="891" alt="Screenshot 2026-12-21 143742" src="https://github.com/user-attachments/assets/9b1730e7-a387-4d13-8de5-f5a972fa4a6f" />
 <img width="1876" height="880" alt="Screenshot 2026-12-21 143724" src="https://github.com/user-attachments/assets/9d7da612-5ddb-4aa3-a517-16f484285852" />
 <img width="1737" height="802" alt="Screenshot 2026-12-21 143638" src="https://github.com/user-attachments/assets/211d5c14-7b7a-4119-9129-6bbeb6d578c6" />
+<img width="1782" height="703" alt="Screenshot 2026-12-21 155346" src="https://github.com/user-attachments/assets/1d9d6921-d921-49d4-875e-0fd539e7f842" />
+<img width="1556" height="728" alt="Screenshot 2026-12-21 155327" src="https://github.com/user-attachments/assets/fe01eceb-50d9-459e-baa0-1c88a5b88cf6" />
+<img width="1202" height="807" alt="Screenshot 2026-12-21 155249" src="https://github.com/user-attachments/assets/3d6d897a-6e6b-4a87-b028-dc9747bde1cf" />
+
 ``
 ### Features Status
 
