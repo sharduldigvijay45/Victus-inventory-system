@@ -1,5 +1,8 @@
 # Victus Inventory Management System
-
+![React](https://img.shields.io/badge/Frontend-React%20(Vite)-61DAFB?logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Backend-Node.js%20%26%20Express-339933?logo=node.js&logoColor=white)
+![MySQL](https://img.shields.io/badge/Database-MySQL-4479A1?logo=mysql&logoColor=white)
+![JWT](https://img.shields.io/badge/Auth-JWT%20%26%20bcrypt-000000?logo=jsonwebtokens&logoColor=white)
 A full-stack Inventory & Sales Order Management System built with **React**, **Node.js / Express**, and **MySQL**.
 
 ## Demo Login Credentials (Local Evaluation Only)
@@ -29,6 +32,11 @@ node server.js
 cd frontend
 npm install
 npm run dev
+```
+## Verification & Testing
+```bash
+cd backend
+node test/verify_logic.js
 ```
 ### 4. Screenshots
 <img width="1912" height="891" alt="Screenshot 2026-12-21 143742" src="https://github.com/user-attachments/assets/9b1730e7-a387-4d13-8de5-f5a972fa4a6f" />
