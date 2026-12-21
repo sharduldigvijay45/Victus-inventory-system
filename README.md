@@ -36,6 +36,7 @@ npm run dev
 <img width="1737" height="802" alt="Screenshot 2026-12-21 143638" src="https://github.com/user-attachments/assets/211d5c14-7b7a-4119-9129-6bbeb6d578c6" />
 ``
 ### Features Status
+
 ### Completed Features
 - Role-based Authentication (Admin & Staff) using JWT and bcrypt
 - Product Management (Add, Edit, Search, Status Active/Inactive, Low Stock filter)
