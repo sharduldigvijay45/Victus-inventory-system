@@ -138,7 +138,7 @@ router.post('/:id/stock', verifyToken, isAdmin, async (req, res) => {
 
     await conn.query(
       `INSERT INTO stock_movements
-       (product_id, movement_type, previous_qty, movement_qty, updated_qty, user_id, remarks, movement_date)
+       (product_id, movement_type, previous_qty, movement_qty, updated_qty, responsible_user, remarks, movement_date)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
       [req.params.id, movement_type, prevQty, qty, updatedQty, req.user.id, finalRemarks, movDate]
     );
